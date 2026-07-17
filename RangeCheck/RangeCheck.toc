@@ -1,0 +1,8 @@
+## Interface: 20505, 20504
+## Title: RangeCheck
+## OptionalDeps: LibClassicSwingTimerAPI
+
+LibStub.lua
+CallbackHandler-1.0.lua
+LibRangeCheck-3.0.lua
+RangeCheck.lua

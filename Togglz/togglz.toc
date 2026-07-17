@@ -1,0 +1,6 @@
+## Interface: 20505, 20504
+## Title: togglz
+## Notes: Simple toggle UI
+## SavedVariables: togglzDB
+
+togglz.lua

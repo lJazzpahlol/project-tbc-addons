@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "updated": "2026-07-17",
+  "addons": [
+    {
+      "name": "Togglz",
+      "zip": "Togglz.zip",
+      "folder": "Togglz",
+      "desc": "In-game toggle bar for the rotations — no macros needed, type /tg for commands.",
+      "version": "1.0",
+      "note": "First release through the updater.",
+      "date": "2026-07-17",
+      "sha256": "33D755C0EFA7DE6A5C260B96F821409AFF9EEFBF0844272525BEB5B2E023DEAF",
+      "size": 1068456,
+      "history": []
+    },
+    {
+      "name": "RangeCheck",
+      "zip": "RangeCheck.zip",
+      "folder": "RangeCheck",
+      "desc": "Accurate range detection the rotations rely on (LibRangeCheck-3.0).",
+      "version": "1.0",
+      "note": "First release through the updater.",
+      "date": "2026-07-17",
+      "sha256": "0C184C880786A3AB569568A6FC840E087358C641C53BFCA1B1264D20B2CEEE1B",
+      "size": 48401,
+      "history": []
+    },
+    {
+      "name": "LibClassicSwingTimerAPI",
+      "zip": "LibClassicSwingTimerAPI.zip",
+      "folder": "LibClassicSwingTimerAPI",
+      "desc": "Swing-timer library the rotations use for melee and wand timing.",
+      "version": "2.1.5",
+      "note": "First release through the updater.",
+      "date": "2026-07-17",
+      "sha256": "A10CB05E071069E7A8BCF4AA65383EBB2CA015DC14D8EE8B164DEB02039F7E90",
+      "size": 32623,
+      "history": []
+    }
+  ]
+}
