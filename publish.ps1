@@ -11,7 +11,9 @@ $tag  = 'addons'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $root
 
-$manifest = Get-Content "$root\addons-manifest.json" -Raw | ConvertFrom-Json
+# -Encoding UTF8 matters: PS 5.1 reads BOM-less files as ANSI otherwise,
+# which mangles em-dashes and any other non-ASCII in the notes.
+$manifest = Get-Content "$root\addons-manifest.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 
 # What's currently released — used to build history automatically.
 $released = $null
