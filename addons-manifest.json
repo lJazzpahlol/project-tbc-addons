@@ -1,42 +1,52 @@
 {
-  "schema": 1,
-  "updated": "2026-07-17",
-  "addons": [
-    {
-      "name": "Togglz",
-      "zip": "Togglz.zip",
-      "folder": "Togglz",
-      "desc": "In-game toggle bar for the rotations — no macros needed, type /tg for commands.",
-      "version": "1.0",
-      "note": "First release through the updater.",
-      "date": "2026-07-17",
-      "sha256": "33D755C0EFA7DE6A5C260B96F821409AFF9EEFBF0844272525BEB5B2E023DEAF",
-      "size": 1068456,
-      "history": []
-    },
-    {
-      "name": "RangeCheck",
-      "zip": "RangeCheck.zip",
-      "folder": "RangeCheck",
-      "desc": "Accurate range detection the rotations rely on (LibRangeCheck-3.0).",
-      "version": "1.0",
-      "note": "First release through the updater.",
-      "date": "2026-07-17",
-      "sha256": "0C184C880786A3AB569568A6FC840E087358C641C53BFCA1B1264D20B2CEEE1B",
-      "size": 48401,
-      "history": []
-    },
-    {
-      "name": "LibClassicSwingTimerAPI",
-      "zip": "LibClassicSwingTimerAPI.zip",
-      "folder": "LibClassicSwingTimerAPI",
-      "desc": "Swing-timer library the rotations use for melee and wand timing.",
-      "version": "2.1.5",
-      "note": "First release through the updater.",
-      "date": "2026-07-17",
-      "sha256": "A10CB05E071069E7A8BCF4AA65383EBB2CA015DC14D8EE8B164DEB02039F7E90",
-      "size": 32623,
-      "history": []
-    }
-  ]
+    "schema":  1,
+    "updated":  "2026-07-19",
+    "addons":  [
+                   {
+                       "name":  "Togglz",
+                       "zip":  "Togglz.zip",
+                       "folder":  "Togglz",
+                       "desc":  "In-game toggle bar for the rotations â€” no macros needed, type /tg for commands.",
+                       "version":  "1.1",
+                       "note":  "New Reflect toggle for the Arms PvP warrior â€” /tg reflect forces the Original spell-reflect logic; off follows your Spell Reflect Mode setting. Pairs with the Arms PvP v1.5 rotation update.",
+                       "date":  "2026-07-19",
+                       "sha256":  "48B94986166913769F690C091487671A006042C1C63A48F8917B7EEF22260004",
+                       "size":  1068491,
+                       "history":  [
+                                       {
+                                           "version":  "1.0",
+                                           "date":  "2026-07-17",
+                                           "note":  "First release through the updater."
+                                       }
+                                   ]
+                   },
+                   {
+                       "name":  "RangeCheck",
+                       "zip":  "RangeCheck.zip",
+                       "folder":  "RangeCheck",
+                       "desc":  "Accurate range detection the rotations rely on (LibRangeCheck-3.0).",
+                       "version":  "1.0",
+                       "note":  "First release through the updater.",
+                       "date":  "2026-07-17",
+                       "sha256":  "0C184C880786A3AB569568A6FC840E087358C641C53BFCA1B1264D20B2CEEE1B",
+                       "size":  48401,
+                       "history":  [
+
+                                   ]
+                   },
+                   {
+                       "name":  "LibClassicSwingTimerAPI",
+                       "zip":  "LibClassicSwingTimerAPI.zip",
+                       "folder":  "LibClassicSwingTimerAPI",
+                       "desc":  "Swing-timer library the rotations use for melee and wand timing.",
+                       "version":  "2.1.5",
+                       "note":  "First release through the updater.",
+                       "date":  "2026-07-17",
+                       "sha256":  "CCCB9109F69DE4CE92BF817EDED89CFBD6D09AC18D5C4D217DE3932F009CDDC0",
+                       "size":  32623,
+                       "history":  [
+
+                                   ]
+                   }
+               ]
 }

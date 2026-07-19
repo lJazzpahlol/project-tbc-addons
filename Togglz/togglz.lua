@@ -43,6 +43,7 @@ Ensure("BUILDRAGE", false)
 Ensure("INTERRUPT", false)
 Ensure("TAUNT", true)
 Ensure("DEFENSIVE", false)
+Ensure("REFLECT", false)
 
 Ensure("DEBUFF", false)
 Ensure("JUDGEOFF", false)
@@ -350,6 +351,7 @@ local CLASS_TOGGLES = {
       { "Interrupt", "INTERRUPT" },
       { "Taunt", "TAUNT" },
       { "Defensive", "DEFENSIVE" },
+      { "Reflect", "REFLECT" },
     }
   },
   PALADIN = {
@@ -1686,6 +1688,7 @@ local function CanonKey(tok)
   if t == "int" or t == "interrupt" then return "INTERRUPT" end
   if t == "taunt" then return "TAUNT" end
   if t == "def" or t == "defensive" or t == "shield" then return "DEFENSIVE" end
+  if t == "reflect" or t == "sr" or t == "spellreflect" then return "REFLECT" end
 
   if t == "auto" then return "AUTO" end
   if t == "tree" or t == "treeform" then return "TREEFORM" end
@@ -1729,7 +1732,7 @@ local function CanonKey(tok)
   if t == "lock" or t == "locked" then return "Locked" end
 
   if tok == "COOLDOWNS" or tok == "Cooldowns" or tok == "Debug" or tok == "Arcane" or tok == "Sting" then return tok end
-  if tok == "ONOFF" or tok == "AOE" or tok == "SHOUTS" or tok == "SUNDER" or tok == "INTERCEPT" or tok == "CHARGE" or tok == "BUILDRAGE" or tok == "INTERRUPT" or tok == "TAUNT" or tok == "DEFENSIVE" or tok == "DEBUFF" or tok == "VE" or tok == "AUTO" or tok == "TREEFORM" or tok == "BUFFS" or tok == "DISPELS" or tok == "DISABLE_DIRECT" or tok == "DAMAGE" or tok == "MANA" or tok == "PET" or tok == "PETPASSIVE" or tok == "MULTISHOTOFF" or tok == "DOTS" or tok == "DRAIN_SOUL" or tok == "STEALTH" or tok == "KIDNEY" or tok == "OPENER_CHEAPSHOT" or tok == "OPENER_GARROTE" or tok == "OPENER_AMBUSH" or tok == "FINISHER_EVISCERATE" or tok == "FINISHER_EXPOSE" or tok == "FINISHER_RUPTURE" or tok == "FINISHER_KIDNEY" or tok == "FINISHER_SLICE" or tok == "OOC" or tok == "WAND" or tok == "OPENWORLD" then return tok end
+  if tok == "ONOFF" or tok == "AOE" or tok == "SHOUTS" or tok == "SUNDER" or tok == "INTERCEPT" or tok == "CHARGE" or tok == "BUILDRAGE" or tok == "INTERRUPT" or tok == "TAUNT" or tok == "DEFENSIVE" or tok == "REFLECT" or tok == "DEBUFF" or tok == "VE" or tok == "AUTO" or tok == "TREEFORM" or tok == "BUFFS" or tok == "DISPELS" or tok == "DISABLE_DIRECT" or tok == "DAMAGE" or tok == "MANA" or tok == "PET" or tok == "PETPASSIVE" or tok == "MULTISHOTOFF" or tok == "DOTS" or tok == "DRAIN_SOUL" or tok == "STEALTH" or tok == "KIDNEY" or tok == "OPENER_CHEAPSHOT" or tok == "OPENER_GARROTE" or tok == "OPENER_AMBUSH" or tok == "FINISHER_EVISCERATE" or tok == "FINISHER_EXPOSE" or tok == "FINISHER_RUPTURE" or tok == "FINISHER_KIDNEY" or tok == "FINISHER_SLICE" or tok == "OOC" or tok == "WAND" or tok == "OPENWORLD" then return tok end
 
   return nil
 end
@@ -1811,6 +1814,7 @@ local function KeyToToken(key)
   if key == "INTERRUPT" then return "interrupt" end
   if key == "TAUNT" then return "taunt" end
   if key == "DEFENSIVE" then return "defensive" end
+  if key == "REFLECT" then return "reflect" end
   if key == "AUTO" then return "auto" end
   if key == "TREEFORM" then return "treeform" end
   if key == "BUFFS" then return "buffs" end
