@@ -7,11 +7,11 @@
                        "zip":  "Togglz.zip",
                        "folder":  "Togglz",
                        "desc":  "In-game toggle bar for the rotations — no macros needed, type /tg for commands.",
-                       "version":  "1.3",
-                       "note":  "The Arcane Mage\u0027s Frostbolt toggle is now clearly labelled \"Frostbolt OFF\" and defaults to off, so Frostbolt runs normally until you turn it on to force pure Arcane Blast. Use /tg frostbolt (or fb) as before.",
+                       "version":  "1.4",
+                       "note":  "New hidden Rank 1 Frostbolt toggle for the Frost Mage PvP rotation: /tg rank1frostbolt (or /tg r1fb) forces Rank 1 Frostbolt for pure kiting. It\u0027s intentionally not shown on the toggle bar - use the macro.",
                        "date":  "2026-07-22",
-                       "sha256":  "503BE27285BCD29CEBED3069DC13012F365595DF45719E68779AFB2EE3CAB69B",
-                       "size":  1068462,
+                       "sha256":  "2F157304645DEE55412C6562A186611E6ABB1C54B56ABA7D3A635856C2971D56",
+                       "size":  1068543,
                        "history":  [
                                        {
                                            "version":  "1.0",
@@ -27,6 +27,11 @@
                                            "version":  "1.2",
                                            "date":  "2026-07-21",
                                            "note":  "New Frostbolt toggle for the Arcane Mage â /tg frostbolt (or fb) turns Frostbolt off so the rotation just spams Arcane Blast. Pairs with the Arcane Mage rotation update that adds an adjustable Frostbolt mana threshold."
+                                       },
+                                       {
+                                           "version":  "1.3",
+                                           "date":  "2026-07-22",
+                                           "note":  "The Arcane Mage\u0027s Frostbolt toggle is now clearly labelled \"Frostbolt OFF\" and defaults to off, so Frostbolt runs normally until you turn it on to force pure Arcane Blast. Use /tg frostbolt (or fb) as before."
                                        }
                                    ]
                    },
@@ -52,7 +57,7 @@
                        "version":  "2.1.5",
                        "note":  "First release through the updater.",
                        "date":  "2026-07-17",
-                       "sha256":  "D6A41039ED27BFAEA249DC56D9F7FD30DD3B9F70E3A68D12D9F8A7292D37D9A3",
+                       "sha256":  "BDDB16BB48837250AAE1A0A6BA1F8D91B784CD0B21202318F0A4C2187013CD18",
                        "size":  32623,
                        "history":  [
 

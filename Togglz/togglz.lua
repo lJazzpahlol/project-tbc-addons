@@ -122,6 +122,7 @@ Ensure("BEAR", false)
 Ensure("WAND", false)
 
 Ensure("FROSTBOLT", false)
+Ensure("RANK1FROSTBOLT", false)  -- hidden, macro-only (/tg rank1frostbolt); no bar row
 
 EnsureTable("Minimap", { Hide = false, Angle = 220 })
 if togglzDB.Minimap.Hide == nil then togglzDB.Minimap.Hide = false end
@@ -1728,6 +1729,7 @@ local function CanonKey(tok)
   if t == "wand" or t == "shoot" then return "WAND" end
 
   if t == "frostbolt" or t == "fb" then return "FROSTBOLT" end
+  if t == "rank1frostbolt" or t == "r1fb" or t == "rank1fb" then return "RANK1FROSTBOLT" end
 
   if t == "stealth" then return "STEALTH" end
   if t == "kidney" then return "KIDNEY" end
@@ -1744,7 +1746,7 @@ local function CanonKey(tok)
   if t == "lock" or t == "locked" then return "Locked" end
 
   if tok == "COOLDOWNS" or tok == "Cooldowns" or tok == "Debug" or tok == "Arcane" or tok == "Sting" then return tok end
-  if tok == "ONOFF" or tok == "AOE" or tok == "SHOUTS" or tok == "SUNDER" or tok == "INTERCEPT" or tok == "CHARGE" or tok == "BUILDRAGE" or tok == "INTERRUPT" or tok == "TAUNT" or tok == "DEFENSIVE" or tok == "REFLECT" or tok == "DEBUFF" or tok == "VE" or tok == "AUTO" or tok == "TREEFORM" or tok == "BUFFS" or tok == "DISPELS" or tok == "DISABLE_DIRECT" or tok == "DAMAGE" or tok == "MANA" or tok == "PET" or tok == "PETPASSIVE" or tok == "MULTISHOTOFF" or tok == "DOTS" or tok == "DRAIN_SOUL" or tok == "STEALTH" or tok == "KIDNEY" or tok == "OPENER_CHEAPSHOT" or tok == "OPENER_GARROTE" or tok == "OPENER_AMBUSH" or tok == "FINISHER_EVISCERATE" or tok == "FINISHER_EXPOSE" or tok == "FINISHER_RUPTURE" or tok == "FINISHER_KIDNEY" or tok == "FINISHER_SLICE" or tok == "OOC" or tok == "WAND" or tok == "OPENWORLD" or tok == "FROSTBOLT" then return tok end
+  if tok == "ONOFF" or tok == "AOE" or tok == "SHOUTS" or tok == "SUNDER" or tok == "INTERCEPT" or tok == "CHARGE" or tok == "BUILDRAGE" or tok == "INTERRUPT" or tok == "TAUNT" or tok == "DEFENSIVE" or tok == "REFLECT" or tok == "DEBUFF" or tok == "VE" or tok == "AUTO" or tok == "TREEFORM" or tok == "BUFFS" or tok == "DISPELS" or tok == "DISABLE_DIRECT" or tok == "DAMAGE" or tok == "MANA" or tok == "PET" or tok == "PETPASSIVE" or tok == "MULTISHOTOFF" or tok == "DOTS" or tok == "DRAIN_SOUL" or tok == "STEALTH" or tok == "KIDNEY" or tok == "OPENER_CHEAPSHOT" or tok == "OPENER_GARROTE" or tok == "OPENER_AMBUSH" or tok == "FINISHER_EVISCERATE" or tok == "FINISHER_EXPOSE" or tok == "FINISHER_RUPTURE" or tok == "FINISHER_KIDNEY" or tok == "FINISHER_SLICE" or tok == "OOC" or tok == "WAND" or tok == "OPENWORLD" or tok == "FROSTBOLT" or tok == "RANK1FROSTBOLT" then return tok end
 
   return nil
 end
@@ -1848,6 +1850,7 @@ local function KeyToToken(key)
   if key == "Arcane" then return "arcane" end
   if key == "VE" then return "ve" end
   if key == "FROSTBOLT" then return "frostbolt" end
+  if key == "RANK1FROSTBOLT" then return "rank1frostbolt" end
   if key == "STEALTH" then return "stealth" end
   if key == "KIDNEY" then return "kidney" end
   if key == "OPENER_CHEAPSHOT" then return "cheapshot" end
