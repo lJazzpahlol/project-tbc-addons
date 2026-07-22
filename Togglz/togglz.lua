@@ -121,7 +121,7 @@ Ensure("BEAR", false)
 
 Ensure("WAND", false)
 
-Ensure("FROSTBOLT", true)
+Ensure("FROSTBOLT", false)
 
 EnsureTable("Minimap", { Hide = false, Angle = 220 })
 if togglzDB.Minimap.Hide == nil then togglzDB.Minimap.Hide = false end
@@ -421,7 +421,7 @@ local CLASS_TOGGLES = {
       { "Cooldowns", "COOLDOWNS" },
       { "Buffs", "BUFFS" },
       { "Mana", "MANA" },
-      { "Frostbolt", "FROSTBOLT" },
+      { "Frostbolt OFF", "FROSTBOLT" },
     },
     DEFAULT = {
       { "OOC", "OOC" },

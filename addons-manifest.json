@@ -1,17 +1,17 @@
 {
     "schema":  1,
-    "updated":  "2026-07-21",
+    "updated":  "2026-07-22",
     "addons":  [
                    {
                        "name":  "Togglz",
                        "zip":  "Togglz.zip",
                        "folder":  "Togglz",
                        "desc":  "In-game toggle bar for the rotations — no macros needed, type /tg for commands.",
-                       "version":  "1.2",
-                       "note":  "New Frostbolt toggle for the Arcane Mage — /tg frostbolt (or fb) turns Frostbolt off so the rotation just spams Arcane Blast. Pairs with the Arcane Mage rotation update that adds an adjustable Frostbolt mana threshold.",
-                       "date":  "2026-07-21",
-                       "sha256":  "8C77621DC97BB7427BE75E6C70D86AF0B2020FE39A354CC75589F8BBCCF33854",
-                       "size":  1068558,
+                       "version":  "1.3",
+                       "note":  "The Arcane Mage\u0027s Frostbolt toggle is now clearly labelled \"Frostbolt OFF\" and defaults to off, so Frostbolt runs normally until you turn it on to force pure Arcane Blast. Use /tg frostbolt (or fb) as before.",
+                       "date":  "2026-07-22",
+                       "sha256":  "503BE27285BCD29CEBED3069DC13012F365595DF45719E68779AFB2EE3CAB69B",
+                       "size":  1068462,
                        "history":  [
                                        {
                                            "version":  "1.0",
@@ -22,6 +22,11 @@
                                            "version":  "1.1",
                                            "date":  "2026-07-19",
                                            "note":  "New Reflect toggle for the Arms PvP warrior — /tg reflect forces the Original spell-reflect logic; off follows your Spell Reflect Mode setting. Pairs with the Arms PvP v1.5 rotation update."
+                                       },
+                                       {
+                                           "version":  "1.2",
+                                           "date":  "2026-07-21",
+                                           "note":  "New Frostbolt toggle for the Arcane Mage â /tg frostbolt (or fb) turns Frostbolt off so the rotation just spams Arcane Blast. Pairs with the Arcane Mage rotation update that adds an adjustable Frostbolt mana threshold."
                                        }
                                    ]
                    },
@@ -47,7 +52,7 @@
                        "version":  "2.1.5",
                        "note":  "First release through the updater.",
                        "date":  "2026-07-17",
-                       "sha256":  "D3C94F469F50AA7FEC6223C2F04AA5A84734081C50F358437EB05031BCA05DBE",
+                       "sha256":  "D6A41039ED27BFAEA249DC56D9F7FD30DD3B9F70E3A68D12D9F8A7292D37D9A3",
                        "size":  32623,
                        "history":  [
 
